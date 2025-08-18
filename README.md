@@ -1,0 +1,1 @@
+# gamedestore-pruebas-automatizadas
